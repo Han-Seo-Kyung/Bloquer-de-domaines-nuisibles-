@@ -1,0 +1,7 @@
+! name: Mes exclusions web
+! description: Domaines masqués 
+! public: false
+! author: Yuri
+
+$discard,site=epsilonscan.to 
+$discard,site=scan-manga.com
